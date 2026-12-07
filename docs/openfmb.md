@@ -67,8 +67,9 @@ adapters while continuing to talk directly to devices through drivers:
 
 * **[Message bus adapters](message-bus-adapter.md)** connect the internal framework message bus with external OpenFMB
   buses over [NATS](nats.md) and [MQTT](mqtt.md).
-  An OpenFMB device adapter on the external bus exposes SunSpec, MESA (DNP3), and IEEE 2030.5 DER devices as OpenFMB
-  nodes, and OpenFMB applications on that bus can interact with the framework.
+  The [Resource Bridge](resource-bridge.md) presents SunSpec, MESA (DNP3), and IEEE 2030.5 DER devices as OpenFMB
+  profile topics on the framework bus, and the adapter relays those topics to the external bus, so OpenFMB
+  applications on that bus can interact with the framework.
 * **Device drivers** enable direct point-to-point communication with controllers and DER devices over Modbus, DNP3,
   and HTTP (IEEE 2030.5).
 * **Identifier mapping and data-model transformations**, provided by the mapping and transform registries of the

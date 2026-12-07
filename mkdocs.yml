@@ -18,6 +18,7 @@ nav:
   - Interoperability Framework:
       - Overview: interoperability-framework.md
       - Interoperability Service: interoperability-service.md
+      - Resource Bridge: resource-bridge.md
       - Message Bus Adapters: message-bus-adapter.md
       - MQTT Protocol Proxy: mqtt.md
       - NATS Protocol Proxy: nats.md
@@ -32,6 +33,8 @@ nav:
       - Grid Signals: grid-signals.md
       - Forecaster Agent: forecaster-agent.md
   - Deployment:
+      - icmstack Installer: icm-stack.md
+      - Configuration UI: configuration-ui.md
       - der-control-fastlib Runtime: der-control-fastlib.md
       - Deploying the Framework and Applications: deployment.md
   - Test Cases: test-cases.md
