@@ -80,7 +80,7 @@ Each component is additionally described on its own page, as follows:
 | [Message Bus Adapters](message-bus-adapter.md) | [message-bus-adapter](https://github.com/interoperability-control-modules/message-bus-adapter) |
 | [MQTT Protocol Proxy](mqtt.md) | [lib-protocol-proxy-mqtt](https://github.com/interoperability-control-modules/lib-protocol-proxy-mqtt) |
 | [NATS Protocol Proxy](nats.md) | [lib-protocol-proxy-nats](https://github.com/interoperability-control-modules/lib-protocol-proxy-nats) |
-| [OpenFMB Integration](openfmb.md) | [openfmb_der](https://github.com/interoperability-control-modules/openfmb_der) |
+| [OpenFMB Integration](openfmb.md) | [message-bus-adapter](https://github.com/interoperability-control-modules/message-bus-adapter) |
 | [Real-Time Control Agent](rt-control.md) ([MESA Modes](mesa-modes.md), [Novel Real-Time Control](novel-real-time-control.md)) | [realtime-control-agent](https://github.com/interoperability-control-modules/realtime-control-agent) |
 | [Scheduler](scheduler.md) | [scheduler](https://github.com/interoperability-control-modules/scheduler) |
 | [ES Control Integration](es-control-integration.md) | [ctrl-eval-engine](https://github.com/interoperability-control-modules/ctrl-eval-engine) |
