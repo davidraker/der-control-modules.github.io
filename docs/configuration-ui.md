@@ -10,10 +10,7 @@ work. Nothing is edited in place. Every change is staged as a **pending change**
 platform's configuration store in one step.
 
 The UI holds no identity on the platform's message bus. It signs in with the platform web user, keeps the web
-service's tokens on the server side, and reaches everything through the web service's REST API. It can also run
-against the [der-control-fastlib runtime](der-control-fastlib.md) through that server's REST API.
-
-Interoperability Control is the name the UI shows in its header.
+service's tokens on the server side, and reaches everything through a RESTful API.
 
 ## Tabs
 
@@ -93,12 +90,9 @@ access to the configuration store, and an RPC allow-list naming the service and 
 The repository's README lists each method and what stops working without it. [icmstack](icm-stack.md) performs the
 whole set-up, including the UI, in one command.
 
-Against der-control-fastlib, start the UI with `--dialect derhost`. The fastlib server has no agent lifecycle, so
-start, stop, enable and disable are not offered there.
-
 ## Requirements
 
 * Python >= 3.10
-* A platform web service with the REST API enabled, or a der-control-fastlib server
+* A platform web service with the REST API enabled
 * The Interoperability Service, Platform Driver and Resource Bridge agents for the corresponding tabs; the
   Message Bus Adapter for remote topics

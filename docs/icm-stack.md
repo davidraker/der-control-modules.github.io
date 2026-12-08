@@ -4,8 +4,8 @@
 
 `icmstack` is a single command-line tool that installs, starts and stops the Interoperability Framework: the
 platform and its web service, the framework agents, the [configuration UI](configuration-ui.md), a message broker and
-the simulated end devices used to test and demonstrate the framework. It replaces the manual steps of
-[Deploying the Framework and Applications](deployment.md) when you want a working system quickly, and it is the
+the simulated end devices used to test and demonstrate the framework. It replaces the manual set-up of the
+platform, agents and UI when you want a working system quickly, and it is the
 easiest way to reproduce the [test cases](test-cases.md) on your own machine.
 
 ## Quick start
@@ -64,7 +64,3 @@ line (`--instance-name site1`) or in the environment (`ICMSTACK_INSTANCE_NAME`),
 
 By default the agents are installed from PyPI. `--agent-source checkout` installs them from working copies instead,
 which is the mode for developing the framework itself.
-
-## Limitations
-
-The der-control-fastlib runtime is not yet available as a backend; `icmstack` currently starts the platform runtime.

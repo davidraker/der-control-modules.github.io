@@ -13,6 +13,10 @@ markdown_extensions:
   - attr_list
   - admonition
 
+exclude_docs: |
+  deployment.md
+  der-control-fastlib.md
+
 nav:
   - Home: index.md
   - Interoperability Framework:
@@ -35,7 +39,5 @@ nav:
   - Deployment:
       - icmstack Installer: icm-stack.md
       - Configuration UI: configuration-ui.md
-      - der-control-fastlib Runtime: der-control-fastlib.md
-      - Deploying the Framework and Applications: deployment.md
   - Test Cases: test-cases.md
 #  - User Guide: user_guide.md

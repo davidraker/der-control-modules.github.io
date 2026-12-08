@@ -86,8 +86,6 @@ Each component is additionally described on its own page, as follows:
 | [ES Control Integration](es-control-integration.md) | [ctrl-eval-engine](https://github.com/interoperability-control-modules/ctrl-eval-engine) |
 | [Grid Signals](grid-signals.md) | [grid-signals](https://github.com/interoperability-control-modules/grid-signals) |
 | [Forecaster Agent](forecaster-agent.md) | [load-forecaster](https://github.com/interoperability-control-modules/load-forecaster) |
-| [der-control-fastlib Runtime](der-control-fastlib.md) | [der-control-fastlib](https://github.com/interoperability-control-modules/der-control-fastlib) |
 
 Links to code and installation instructions can also be found at the top of each component page.
-A step-by-step guide to deploying the framework and applications on the der-control-fastlib runtime is
-given under [Deployment](deployment.md).
+The [icmstack installer](icm-stack.md) installs and starts the framework and its configuration UI.

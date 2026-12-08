@@ -501,7 +501,7 @@ The service is at an early stage. Current limitations:
 ## Requirements
 
 * Python >= 3.10
-* The modular platform core (version 2.0.0rc30 or later) or the [der-control-fastlib runtime](der-control-fastlib.md).
+* An installed and running platform
 * Runtime libraries, installed with the package: `convtools`, `networkx`, `pydantic` 2, `pyparsing`, `treelib`
 * Optional `discovery` extra for the SunSpec discovery tool: `pysunspec2`
 
@@ -517,5 +517,4 @@ vctl status
 ```
 
 Other agents look the service up by the identity `platform.presentation`, so keep that identity unless the callers are
-also changed. For deployment on the der-control-fastlib runtime, including as a container, see
-[Deployment](deployment.md).
+also changed. To install and start the service together with the rest of the framework, see [icmstack](icm-stack.md).
