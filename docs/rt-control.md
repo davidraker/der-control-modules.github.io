@@ -127,13 +127,7 @@ real-time control.
 
 ## Installation
 
-Before installing, the platform should be installed and running and its virtual environment should be active.
-
-```shell
-git clone https://github.com/interoperability-control-modules/realtime-control-agent
-vctl install ./realtime-control-agent --vip-identity der.rtcontrol --tag rtcontrol --start
-vctl config store der.rtcontrol config path/to/config.json
-```
+[icmstack](icm-stack.md) installs and starts the agent (`icmstack start rtc`). To install it by hand, install the `realtime-control-agent` package into the platform's environment and start it as an agent. Store its configuration in the platform's configuration store, or edit it on the **Agents** tab of the [configuration UI](configuration-ui.md).
 
 The [novel modes](novel-real-time-control.md) additionally require Julia and the Control Evaluation Engine; see
 [ES Control Integration](es-control-integration.md).

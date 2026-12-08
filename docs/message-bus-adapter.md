@@ -82,11 +82,7 @@ MQTT bus:
 A proxy is launched for every configured adapter when the configuration is loaded, and the adapter stays idle with a
 warning until a `bus_type` is configured. Changing `bus_type` at runtime is not supported; restart the agent instead.
 
-Store the configuration in the platform's configuration store, or edit it from the [Bridges tab of the configuration UI](configuration-ui.md):
-
-```shell
-vctl config store platform.bus_adapter config path/to/config.json
-```
+Store the configuration in the platform's configuration store, or edit it from the [Bridges tab of the configuration UI](configuration-ui.md).
 
 ## Requirements
 
@@ -98,18 +94,10 @@ vctl config store platform.bus_adapter config path/to/config.json
 
 ## Installation
 
-Before installing, the platform should be installed and running and its virtual environment active. [icmstack](icm-stack.md) does all of this for you.
-Install the protocol proxy for the bus you intend to use, then install the adapter:
+[icmstack](icm-stack.md) installs and starts the adapter together with a broker (`icmstack start bus-adapter`). To install it by hand, install the protocol proxy for the bus you intend to use,
 
 ```shell
 pip install git+https://github.com/interoperability-control-modules/lib-protocol-proxy-mqtt   # or lib-protocol-proxy-nats
-git clone https://github.com/interoperability-control-modules/message-bus-adapter
-vctl install ./message-bus-adapter --vip-identity platform.bus_adapter --tag bus_adapter --start
-vctl config store platform.bus_adapter config path/to/config.json
 ```
 
-View the status of the installed agent:
-
-```shell
-vctl status
-```
+then install the `message-bus-adapter` package into the platform's environment and start it as an agent with the identity `platform.bus_adapter`. Its state is shown on the **Agents** tab of the [configuration UI](configuration-ui.md) and by `icmstack status`.

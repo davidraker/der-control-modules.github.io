@@ -73,9 +73,8 @@ The Scheduler subscribes to this topic through its `load_forecast_topic` and `lo
 
 ## Installation
 
-Before installing, VOLTTRON should be installed and running with its virtual environment active.
+Before installing, the platform should be installed and running with its virtual environment active. Clone the repository, install the package into that environment, and start it as an agent of the platform. Then store its configuration in the platform's configuration store, or edit it on the **Agents** tab of the [configuration UI](configuration-ui.md).
 
 ```shell
 git clone https://github.com/interoperability-control-modules/load-forecaster
-vctl install ./load-forecaster --tag load-forecaster --start
 ```

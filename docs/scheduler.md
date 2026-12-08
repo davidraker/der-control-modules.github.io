@@ -108,10 +108,4 @@ record of the computed schedule for historians and other subscribers, such as th
 
 ## Installation
 
-Before installing, VOLTTRON should be installed and running with its virtual environment active.
-
-```shell
-git clone https://github.com/interoperability-control-modules/scheduler
-vctl install ./scheduler --vip-identity agent.scheduler --tag scheduler --start
-vctl config store agent.scheduler config path/to/config.json
-```
+[icmstack](icm-stack.md) installs and starts the scheduler (`icmstack start scheduler`). To install it by hand, install the `scheduler` package into the platform's environment and start it as an agent. Store its configuration in the platform's configuration store, or edit it on the **Agents** tab of the [configuration UI](configuration-ui.md).

@@ -436,11 +436,7 @@ Each entry in `formats` is keyed by format name:
 | `fields` | list of strings | The fields the format can carry, as dotted paths with `*` for repeating groups. Used to measure how much of the format a transform covers. |
 
 Configuration definitions are authoritative: a transform for a pair that already exists replaces the earlier one, and
-a pair defined twice in one configuration keeps the first and logs a warning. Store the configuration with:
-
-```shell
-vctl config store platform.presentation config path/to/config.json
-```
+a pair defined twice in one configuration keeps the first and logs a warning. Store the configuration in the platform's configuration store, or edit it on the **Agents** tab of the [configuration UI](configuration-ui.md).
 
 ## Consuming a resource from another agent
 
@@ -507,14 +503,6 @@ The service is at an early stage. Current limitations:
 
 ## Installation
 
-Before installing, the platform should be installed and running and its virtual environment active. [icmstack](icm-stack.md) sets all of this up, and the [configuration UI](configuration-ui.md) manages the service once it runs.
+[icmstack](icm-stack.md) installs and starts the service together with the rest of the framework (`icmstack start interop`), and the [configuration UI](configuration-ui.md) manages it once it runs. To install it by hand, install the `interoperability-service` package into the platform's environment and start it as an agent with the identity `platform.presentation`.
 
-```shell
-git clone https://github.com/interoperability-control-modules/interoperability-service
-vctl install ./interoperability-service --vip-identity platform.presentation --tag interop --start
-vctl config store platform.presentation config path/to/config.json
-vctl status
-```
-
-Other agents look the service up by the identity `platform.presentation`, so keep that identity unless the callers are
-also changed. To install and start the service together with the rest of the framework, see [icmstack](icm-stack.md).
+Other agents look the service up by that identity, so keep it unless the callers are also changed.
