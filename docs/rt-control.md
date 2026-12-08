@@ -32,7 +32,7 @@ Table: Energy Storage Systems Implemented in the Real-Time Control Agent {#stora
 ### UseCase
 
 UseCases are information services intended to collect data necessary to actualize some goal with the storage system.
-The UseCase ingests data from elsewhere in the VOLTTRON ecosystem, performs any necessary model calculations or
+The UseCase ingests data from elsewhere in the ecosystem, performs any necessary model calculations or
 transformations, and makes it available to control modes through properties. Eight built-in Use Cases are available,
 as shown in [](#use-cases) (It should be noted that some modelled values are provided only as stubs.
 These may be implemented by users who subclass these with their own model.)
@@ -89,12 +89,12 @@ pages.
 
 | Parameter             | Description                                                                     |
 |-----------------------|---------------------------------------------------------------------------------|
-| `ess_topic`           | A VOLTTRON topic which will be monitored for publishes from the storage device. |
+| `ess_topic`           | A topic which will be monitored for publishes from the storage device.         |
 | `soc_point`           | The point name to read state of charge from publishes on the ess_topic.         |
 | `power_reading_point` | The point name to read power from publishes on the ess_topic.                   |
-| `power_command_topic` | A VOLTTRON topic which will be used to command power set points.                |
+| `power_command_topic` | A topic which will be used to command power set points.                        |
 | `power_command_point` | The point name to write set point commands on the power_command_topic.          |
-| `actuator_vip`        | The VOLTTRON vip-identity of the agent being used to actuate the ESS.           |
+| `actuator_vip`        | The vip-identity of the agent being used to actuate the ESS.                   |
 | `actuation_method`    | The method name used to command the actuator agent over RPC.                    |
 | `actuation_kwargs`    | Any keyword arguments to be provided to the actuator agent.                     |
 | `rounding_precision`  | The number of decimal places to which to round values when commanding power.    |
@@ -102,7 +102,7 @@ pages.
 ### Use case settings (`use_cases`)
 
 Each use case data point is configured with a pair of keys, `<identifier>_topic` and `<identifier>_point`, naming the
-VOLTTRON topic to subscribe to and the point within the received message. For example, the Energy Arbitrage use case
+topic to subscribe to and the point within the received message. For example, the Energy Arbitrage use case
 uses `actual_price_topic` and `actual_price_point`.
 
 | Use Case               | Identifier          | Description                           |

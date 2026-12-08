@@ -2,7 +2,7 @@
 
 [Code & Installation Instructions](https://github.com/interoperability-control-modules/scheduler){ .md-button }
 
-The scheduler agent plays a vital role within the VOLTTRON agents' framework, facilitating efficient energy management
+The scheduler agent plays a vital role within the agents' framework, facilitating efficient energy management
 and ensuring seamless integration with other service agents. The agent is primarily responsible for scheduling energy
 storage and grid operations by leveraging forecasted data on demand, generation, and pricing. It is supported by a
 modular architecture allowing for incorporating various algorithmic approaches to optimize energy scheduling
@@ -104,7 +104,7 @@ record of the computed schedule for historians and other subscribers, such as th
 ## Requirements
 
 * Python >= 3.10
-* VOLTTRON >= 10.0
+* An installed and running platform
 
 ## Installation
 
